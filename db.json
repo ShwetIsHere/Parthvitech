@@ -3,7 +3,7 @@
     {
       "employeeId": "E0333",
       "name": "Shwet Patel",
-      "email": "patel.s.manojbhai@nuv.com",
+      "email": "patel.s.manojbhai@nuv.ac.in",
       "department": "Engineering",
       "designation": "Software Engineer",
       "status": "Active",
@@ -80,6 +80,15 @@
       "department": "Engineering",
       "designation": "QA Engineer",
       "status": "Active"
+    },
+    {
+      "employeeId": "E0200",
+      "name": "Manoj Patel",
+      "email": "manoj.d.patel@nuv.ac.in",
+      "department": "Finance",
+      "designation": "CA",
+      "status": "Active",
+      "id": 10
     }
   ]
 }
