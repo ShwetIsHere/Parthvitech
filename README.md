@@ -94,7 +94,7 @@ As asked in the given document, these features are included:
 
 ---
 
-## Project Structure
+## Project Structure and API Integration
 
 - `src/api/employeeApi.js` - API calls (`GET`, `POST`, `PUT`)
 - `src/constants/employeeConstants.js` - Departments, statuses, and default form values
@@ -102,3 +102,25 @@ As asked in the given document, these features are included:
 - `src/components/` - Reusable UI pieces (Header, StatsBar, SearchFilterBar, EmployeeTable, EmployeeFormModal, StatusBadge, FeedbackBanner, StateFeedback)
 - `src/App.jsx` - Main state, filtering, and API flow
 - `db.json` - Sample employee data for JSON Server
+
+Employee records are not hardcoded inside the UI components.
+When the app opens, `App.jsx` calls `fetchEmployees()` from `src/api/employeeApi.js` to load data from JSON Server.
+When you add or edit an employee, the modal sends a `POST` or `PUT` request and refreshes the list from the API.
+Search and filters work on top of that loaded data using `useMemo`.
+
+---
+
+## Screenshots
+
+Add screenshots of the listing screen and the add/edit form screens here (for example inside a `screenshots/` folder):
+
+- Employee Listing (desktop and mobile)
+- Add Employee modal
+- Edit Employee modal
+
+---
+
+## Notes
+
+- All names and code follow a simple, consistent style with no lint warnings or console errors.
+- Features like login, roles, payroll, leave, file uploads, and deployment are kept out of scope as mentioned in the document.

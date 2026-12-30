@@ -1,13 +1,13 @@
 {
   "employees": [
     {
-      "id": 1,
       "employeeId": "E0333",
       "name": "Shwet Patel",
       "email": "patel.s.manojbhai@nuv.com",
       "department": "Engineering",
       "designation": "Software Engineer",
-      "status": "Active"
+      "status": "Active",
+      "id": 1
     },
     {
       "id": 2,
@@ -55,13 +55,13 @@
       "status": "Active"
     },
     {
-      "id": 7,
       "employeeId": "E0420",
       "name": "Charles Gandhi",
       "email": "charls.p.gandhi@nuv.ac.in",
       "department": "Human Resources",
       "designation": "HR Executive",
-      "status": "Active"
+      "status": "Inactive",
+      "id": 7
     },
     {
       "id": 8,

@@ -1,7 +1,16 @@
 const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/$/, '');
 const EMPLOYEES_ENDPOINT = `${API_BASE_URL}/employees`;
 
-async function handleResponse(response) {
+async function request(url, options) {
+  let response;
+  try {
+    response = await fetch(url, options);
+  } catch {
+    throw new Error(
+      'Could not connect to the API server. Make sure npm run server (or npm run dev:all) is running.'
+    );
+  }
+
   if (!response.ok) {
     let errorMessage = `Request failed with status ${response.status}`;
     try {
@@ -18,14 +27,13 @@ async function handleResponse(response) {
 }
 
 export async function fetchEmployees() {
-  const response = await fetch(EMPLOYEES_ENDPOINT, {
+  return request(EMPLOYEES_ENDPOINT, {
     headers: { Accept: 'application/json' },
   });
-  return handleResponse(response);
 }
 
 export async function createEmployee(employeeData) {
-  const response = await fetch(EMPLOYEES_ENDPOINT, {
+  return request(EMPLOYEES_ENDPOINT, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -33,11 +41,10 @@ export async function createEmployee(employeeData) {
     },
     body: JSON.stringify(employeeData),
   });
-  return handleResponse(response);
 }
 
 export async function updateEmployee(id, employeeData) {
-  const response = await fetch(`${EMPLOYEES_ENDPOINT}/${encodeURIComponent(id)}`, {
+  return request(`${EMPLOYEES_ENDPOINT}/${encodeURIComponent(id)}`, {
     method: 'PUT',
     headers: {
       'Content-Type': 'application/json',
@@ -45,5 +52,4 @@ export async function updateEmployee(id, employeeData) {
     },
     body: JSON.stringify({ ...employeeData, id }),
   });
-  return handleResponse(response);
 }
