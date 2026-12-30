@@ -2,102 +2,84 @@
   "employees": [
     {
       "id": 1,
-      "employeeId": "EMP-1001",
-      "name": "Aarav Sharma",
-      "email": "aarav.sharma@parthvitech.com",
+      "employeeId": "E0333",
+      "name": "Shwet Patel",
+      "email": "patel.s.manojbhai@nuv.com",
       "department": "Engineering",
-      "designation": "Senior Frontend Engineer",
+      "designation": "Software Engineer",
       "status": "Active"
     },
     {
       "id": 2,
-      "employeeId": "EMP-1002",
-      "name": "Priya Patel",
-      "email": "priya.patel@parthvitech.com",
-      "department": "Human Resources",
-      "designation": "HR Manager",
+      "employeeId": "E1103",
+      "name": "Vivek Patel",
+      "email": "vivekkumar.j.patel@nuv.ac.in",
+      "department": "Engineering",
+      "designation": "Frontend Developer",
       "status": "Active"
     },
     {
       "id": 3,
-      "employeeId": "EMP-1003",
-      "name": "Rohan Kulkarni",
-      "email": "rohan.kulkarni@parthvitech.com",
-      "department": "Design",
-      "designation": "Product Designer",
-      "status": "On Leave"
+      "employeeId": "E1105",
+      "name": "Jay Jaiswal",
+      "email": "jay.l.jaiswal@nuv.ac.in",
+      "department": "Product",
+      "designation": "Product Analyst",
+      "status": "Active"
     },
     {
       "id": 4,
-      "employeeId": "EMP-1004",
-      "name": "Sneha Nair",
-      "email": "sneha.nair@parthvitech.com",
-      "department": "Engineering",
-      "designation": "Backend Engineer",
+      "employeeId": "E1104",
+      "name": "Maharishi Bhatt",
+      "email": "aharishi.h.bhatt@nuv.ac.in",
+      "department": "Design",
+      "designation": "UI/UX Designer",
       "status": "Active"
     },
     {
       "id": 5,
-      "employeeId": "EMP-1005",
-      "name": "Vikram Mehta",
-      "email": "vikram.mehta@parthvitech.com",
-      "department": "Product",
-      "designation": "Product Manager",
-      "status": "Active"
+      "employeeId": "E1105",
+      "name": "Ujjaval Rathod",
+      "email": "ujjaval.r.rathod@nuv.ac.in",
+      "department": "Engineering",
+      "designation": "Backend Developer",
+      "status": "On Leave"
     },
     {
       "id": 6,
-      "employeeId": "EMP-1006",
-      "name": "Ananya Iyer",
-      "email": "ananya.iyer@parthvitech.com",
-      "department": "Finance",
-      "designation": "Financial Analyst",
-      "status": "Inactive"
+      "employeeId": "E0233",
+      "name": "Omkar Mahindrakar",
+      "email": "omkar.a.mahindrakar@nuv.ac.in",
+      "department": "Operations",
+      "designation": "Operations Coordinator",
+      "status": "Active"
     },
     {
       "id": 7,
-      "employeeId": "EMP-1007",
-      "name": "Kabir Verma",
-      "email": "kabir.verma@parthvitech.com",
-      "department": "Operations",
-      "designation": "Operations Lead",
+      "employeeId": "E0420",
+      "name": "Charles Gandhi",
+      "email": "charls.p.gandhi@nuv.ac.in",
+      "department": "Human Resources",
+      "designation": "HR Executive",
       "status": "Active"
     },
     {
       "id": 8,
-      "employeeId": "EMP-1008",
-      "name": "Meera Joshi",
-      "email": "meera.joshi@parthvitech.com",
-      "department": "Engineering",
-      "designation": "QA Engineer",
-      "status": "On Leave"
-    },
-    {
-      "id": 9,
-      "employeeId": "EMP-1009",
-      "name": "Siddharth Rao",
-      "email": "siddharth.rao@parthvitech.com",
-      "department": "Design",
-      "designation": "UI/UX Researcher",
-      "status": "Active"
-    },
-    {
-      "id": 10,
-      "employeeId": "EMP-1010",
-      "name": "Neha Deshmukh",
-      "email": "neha.deshmukh@parthvitech.com",
-      "department": "Human Resources",
-      "designation": "Talent Acquisition Specialist",
+      "employeeId": "E0512",
+      "name": "Nakul Prajapati",
+      "email": "nakul.y.prajapati@nuv.ac.in",
+      "department": "Finance",
+      "designation": "Accounts Associate",
       "status": "Inactive"
     },
     {
-      "employeeId": "333",
-      "name": "Shwet Patel",
-      "email": "shwetmanojbhai@gmail.com",
+      "id": 9,
+      "employeeId": "E0514",
+      "name": "Mahendra Kumavat",
+      "email": "mahendra.k.kumavat@muv.ac.in",
       "department": "Engineering",
-      "designation": "Software Developer",
-      "status": "Inactive",
-      "id": 11
+      "designation": "QA Engineer",
+      "status": "Active"
     }
   ]
 }

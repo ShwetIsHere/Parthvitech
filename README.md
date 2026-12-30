@@ -79,16 +79,16 @@ npm run dev
 
 ## Mock API Configuration & Endpoints
 
-The mock database lives in `db.json` with 10 sample employees containing only the required fields:
+The mock database lives in `db.json` with 9 sample employees containing only the required fields:
 
 ```json
 {
   "id": 1,
-  "employeeId": "EMP-1001",
-  "name": "Aarav Sharma",
-  "email": "aarav.sharma@parthvitech.com",
+  "employeeId": "E0333",
+  "name": "Shwet Patel",
+  "email": "patel.s.manojbhai@nuv.com",
   "department": "Engineering",
-  "designation": "Senior Frontend Engineer",
+  "designation": "Software Engineer",
   "status": "Active"
 }
 ```
