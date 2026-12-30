@@ -1,0 +1,103 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "employeeId": "EMP-1001",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@parthvitech.com",
+      "department": "Engineering",
+      "designation": "Senior Frontend Engineer",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "employeeId": "EMP-1002",
+      "name": "Priya Patel",
+      "email": "priya.patel@parthvitech.com",
+      "department": "Human Resources",
+      "designation": "HR Manager",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "employeeId": "EMP-1003",
+      "name": "Rohan Kulkarni",
+      "email": "rohan.kulkarni@parthvitech.com",
+      "department": "Design",
+      "designation": "Product Designer",
+      "status": "On Leave"
+    },
+    {
+      "id": 4,
+      "employeeId": "EMP-1004",
+      "name": "Sneha Nair",
+      "email": "sneha.nair@parthvitech.com",
+      "department": "Engineering",
+      "designation": "Backend Engineer",
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "employeeId": "EMP-1005",
+      "name": "Vikram Mehta",
+      "email": "vikram.mehta@parthvitech.com",
+      "department": "Product",
+      "designation": "Product Manager",
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "employeeId": "EMP-1006",
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer@parthvitech.com",
+      "department": "Finance",
+      "designation": "Financial Analyst",
+      "status": "Inactive"
+    },
+    {
+      "id": 7,
+      "employeeId": "EMP-1007",
+      "name": "Kabir Verma",
+      "email": "kabir.verma@parthvitech.com",
+      "department": "Operations",
+      "designation": "Operations Lead",
+      "status": "Active"
+    },
+    {
+      "id": 8,
+      "employeeId": "EMP-1008",
+      "name": "Meera Joshi",
+      "email": "meera.joshi@parthvitech.com",
+      "department": "Engineering",
+      "designation": "QA Engineer",
+      "status": "On Leave"
+    },
+    {
+      "id": 9,
+      "employeeId": "EMP-1009",
+      "name": "Siddharth Rao",
+      "email": "siddharth.rao@parthvitech.com",
+      "department": "Design",
+      "designation": "UI/UX Researcher",
+      "status": "Active"
+    },
+    {
+      "id": 10,
+      "employeeId": "EMP-1010",
+      "name": "Neha Deshmukh",
+      "email": "neha.deshmukh@parthvitech.com",
+      "department": "Human Resources",
+      "designation": "Talent Acquisition Specialist",
+      "status": "Inactive"
+    },
+    {
+      "employeeId": "333",
+      "name": "Shwet Patel",
+      "email": "shwetmanojbhai@gmail.com",
+      "department": "Engineering",
+      "designation": "Software Developer",
+      "status": "Inactive",
+      "id": 11
+    }
+  ]
+}
